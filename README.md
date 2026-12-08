@@ -12,6 +12,9 @@ Your agent reviews, another one fixes, the reviewer finds more. tollgate keeps t
 
 </div>
 
+> Want all 5 rule sets (CLAUDE.md for Claude Code/Codex/Cursor), .env Read protection (settings.json), 15 one-job prompts, and a 10-minute install in one folder?<br>
+> Guides: [ccpackbyneil.vercel.app](https://ccpackbyneil.vercel.app/) · Pack ($12): [neilxbt.gumroad.com/l/claude-code-setup-pack](https://neilxbt.gumroad.com/l/claude-code-setup-pack)
+
 On five public repos, **46% of the findings that came after round one were on lines already there, unchanged, in round one.** Most PRs get one round; 12.9% get three or more. [The numbers, and what they don't say](#does-it-work).
 
 ## For your coding agent
